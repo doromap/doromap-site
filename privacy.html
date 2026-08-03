@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de confidentialité — Doro Map</title>
+  <meta name="description" content="Politique de confidentialité de Doro Map.">
+  <style>
+:root {
+  --bg: #F2EAEF; --surface: #FFF7FA; --primary: #B42C4B; --primary-dark: #8B1F3A;
+  --text: #0F0C10; --text-secondary: #6b5f68; --border: #E8D6DF;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.7;
+  min-height: 100vh; padding: 40px 20px;
+}
+.wrap { max-width: 780px; margin: 0 auto; }
+.header {
+  text-align: center; margin-bottom: 48px; padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+.brand {
+  font-family: Georgia, serif; font-size: 40px; color: var(--primary);
+  text-decoration: none; margin-bottom: 8px; display: inline-block;
+}
+.back { display: inline-block; margin-bottom: 20px; color: var(--primary); text-decoration: none; font-size: 14px; }
+.back:hover { text-decoration: underline; }
+h1 { font-family: Georgia, serif; font-size: 32px; margin: 24px 0 16px; color: var(--text); }
+h2 { font-size: 22px; margin: 32px 0 12px; color: var(--primary); font-weight: 600; }
+h3 { font-size: 18px; margin: 24px 0 8px; color: var(--text); font-weight: 600; }
+p, li { color: var(--text); font-size: 15px; margin-bottom: 12px; }
+ul, ol { padding-left: 24px; margin-bottom: 16px; }
+li { margin-bottom: 6px; }
+strong { color: var(--primary-dark); }
+em { color: var(--text-secondary); }
+a { color: var(--primary); }
+hr {
+  border: none; border-top: 1px solid var(--border); margin: 32px 0;
+}
+code {
+  background: var(--surface); padding: 2px 6px; border-radius: 4px;
+  font-size: 13px; color: var(--primary-dark);
+}
+pre {
+  background: var(--surface); padding: 16px; border-radius: 8px;
+  overflow-x: auto; margin: 16px 0; border: 1px solid var(--border);
+}
+table {
+  width: 100%; border-collapse: collapse; margin: 16px 0;
+  border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+}
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 14px; }
+th { background: var(--surface); font-weight: 600; }
+.footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border);
+          text-align: center; font-size: 13px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <a href="index.html" class="brand">Doro Map</a>
+    </div>
+    <a href="index.html" class="back">← Retour</a>
+    <h1>Politique de confidentialité — Doro Map</h1>
+<p><strong>Dernière mise à jour : 3 août 2026</strong></p>
+<p>Cette politique de confidentialité décrit la manière dont <strong>Doro Map</strong> (« nous », « notre », « l'app ») collecte, utilise, stocke et protège vos données personnelles. Elle s'applique à toute personne utilisant l'application mobile Doro Map sur iOS.</p>
+<p>Contact : <strong>support@doromap.app</strong></p>
+<hr />
+<h2>1. Principe fondateur</h2>
+<p>Doro Map est une application de journal intime cartographique. Son unique raison d'être est de <strong>rester privée par défaut</strong>. Nous ne vendons, ne louons, ne partageons, ni ne monétisons vos données personnelles à des fins publicitaires ou de profilage.</p>
+<hr />
+<h2>2. Données collectées</h2>
+<h3>2.1 Données que vous fournissez</h3>
+<ul>
+<li><strong>Compte</strong> : adresse e-mail (via inscription classique ou Sign in with Apple), pseudo choisi lors de l'onboarding.</li>
+<li><strong>Souvenirs</strong> : coordonnées GPS du point que vous placez, date, lieu textuel, partenaire (optionnel), description (optionnelle), note sur 5 (optionnelle), photo (optionnelle, stockée en base64 sur nos serveurs).</li>
+<li><strong>Code d'accès</strong> : un code à 4 chiffres optionnel stocké localement sur votre appareil uniquement (jamais transmis à nos serveurs).</li>
+<li><strong>Amitiés</strong> : quand vous scannez le QR code d'un ami, la relation <code>friend_code ↔ friend_code</code> est enregistrée côté serveur.</li>
+<li><strong>Signalements</strong> : si vous signalez un souvenir public d'un autre utilisateur, un enregistrement <code>(memory_id, votre_account_id, raison_optionnelle)</code> est créé pour la modération.</li>
+</ul>
+<h3>2.2 Données collectées automatiquement</h3>
+<ul>
+<li><strong>Identifiant d'appareil (<code>device_id</code>)</strong> : un identifiant aléatoire généré localement à l'installation, permettant de lier plusieurs sessions/comptes au même appareil. Non transmis à des tiers.</li>
+<li><strong>Session (JWT)</strong> : jeton de session signé, expirant après 30 jours d'inactivité, stocké en Keychain (Apple SecureStore).</li>
+<li><strong>Adresse IP</strong> : enregistrée temporairement dans les logs de notre serveur (rotation de 7 jours) pour raisons de sécurité et anti-abus.</li>
+</ul>
+<h3>2.3 Données que nous NE collectons PAS</h3>
+<ul>
+<li>Nous ne collectons pas d'identifiant publicitaire (IDFA).</li>
+<li>Nous n'utilisons pas Google Analytics, Facebook SDK, Segment, Mixpanel ou équivalent.</li>
+<li>Nous ne suivons pas votre activité entre les apps ou sites web.</li>
+<li>Nous ne partageons aucune donnée avec des courtiers en données.</li>
+<li><strong>Doro Map ne fait aucun tracking cross-app au sens de l'App Tracking Transparency (ATT) d'Apple.</strong></li>
+</ul>
+<hr />
+<h2>3. Utilisation de vos données</h2>
+<p>Vos données sont utilisées <strong>exclusivement</strong> pour :</p>
+<ol>
+<li>Vous fournir les fonctionnalités de l'app (afficher vos souvenirs, gérer votre compte, etc.).</li>
+<li>Envoyer les e-mails transactionnels nécessaires (réinitialisation de mot de passe).</li>
+<li>Synchroniser vos souvenirs entre vos appareils si vous vous connectez avec le même compte.</li>
+<li>Modérer le contenu de la <strong>carte publique</strong> (souvenirs partagés publiquement) sur signalement de la communauté.</li>
+</ol>
+<p>Nous ne prenons <strong>aucune</strong> décision automatisée à votre sujet, aucun profilage, aucune publicité ciblée.</p>
+<hr />
+<h2>4. Base légale (RGPD)</h2>
+<ul>
+<li><strong>Exécution du contrat</strong> (art. 6.1.b RGPD) : traitement de vos souvenirs, de votre compte, des amitiés.</li>
+<li><strong>Intérêt légitime</strong> (art. 6.1.f) : sécurité (logs IP), modération (signalements).</li>
+<li><strong>Consentement</strong> (art. 6.1.a) : partage sur la carte publique — désactivé par défaut, toujours opt-in par souvenir.</li>
+</ul>
+<hr />
+<h2>5. Partage des données</h2>
+<p>Nous partageons vos données <strong>uniquement</strong> avec :</p>
+<ul>
+<li><strong>Nos hébergeurs techniques</strong> : Emergent (frontend + API), MongoDB Atlas (base de données) — situés en Europe (Frankfurt).</li>
+<li><strong>Apple (Sign in with Apple, App Store, StoreKit)</strong> : pour l'authentification et les paiements. Consulter la politique d'Apple.</li>
+<li><strong>RevenueCat</strong> : gestion des achats intégrés (uniquement l'<code>app_user_id</code> — un identifiant anonyme — et les événements de transaction).</li>
+<li><strong>Resend</strong> : envoi des e-mails de réinitialisation de mot de passe (uniquement l'adresse e-mail concernée).</li>
+</ul>
+<p>Aucun autre tiers. Aucune revente. Aucun partage à des fins commerciales.</p>
+<hr />
+<h2>6. Durée de conservation</h2>
+<ul>
+<li><strong>Compte actif</strong> : conservation tant que votre compte existe.</li>
+<li><strong>Compte supprimé</strong> : suppression immédiate de toutes vos données (souvenirs, amitiés, sessions, mots de passe hashés, signalements que vous avez faits). Les journaux serveur peuvent conserver l'IP jusqu'à 7 jours.</li>
+<li><strong>Souvenirs marqués publics</strong> : restent visibles sur la carte publique jusqu'à ce que vous les repassiez en privé ou supprimiez le souvenir.</li>
+</ul>
+<hr />
+<h2>7. Vos droits</h2>
+<p>Conformément au RGPD et aux lois équivalentes (CCPA, LGPD…), vous disposez à tout moment des droits suivants :</p>
+<ul>
+<li><strong>Accès</strong> : Réglages → Exporter mes données (export JSON complet).</li>
+<li><strong>Rectification</strong> : Réglages → modifier votre pseudo ou vos souvenirs à tout moment.</li>
+<li><strong>Effacement (droit à l'oubli)</strong> : Réglages → Supprimer mon compte. La suppression est <strong>immédiate et irréversible</strong>.</li>
+<li><strong>Portabilité</strong> : L'export JSON est réutilisable dans une autre app.</li>
+<li><strong>Opposition et limitation</strong> : contactez-nous à support@doromap.app.</li>
+<li><strong>Réclamation</strong> : vous pouvez déposer une réclamation auprès de la CNIL (France) ou de l'autorité de protection des données de votre pays.</li>
+</ul>
+<p>Pour Sign in with Apple : lorsque vous supprimez votre compte Doro Map, nous appelons également l'endpoint de révocation Apple pour retirer votre lien d'authentification.</p>
+<hr />
+<h2>8. Sécurité</h2>
+<ul>
+<li>Toutes les communications avec nos serveurs se font en <strong>HTTPS</strong> (TLS 1.2+).</li>
+<li>Les mots de passe sont hashés avec <strong>bcrypt</strong>.</li>
+<li>Les sessions utilisent des jetons aléatoires de 48 octets, expirant après 30 jours d'inactivité.</li>
+<li>Les codes de réinitialisation de mot de passe expirent après 30 minutes et sont à usage unique.</li>
+<li>Aucune donnée sensible n'est stockée en clair.</li>
+</ul>
+<p>Cependant, aucun système n'est infaillible. Si vous soupçonnez une compromission, contactez-nous immédiatement.</p>
+<hr />
+<h2>9. Enfants</h2>
+<p>Doro Map est destinée à un public adulte (17+ selon la classification App Store).<br />
+Nous ne collectons pas sciemment de données de personnes de moins de 17 ans. Si vous êtes parent et pensez que votre enfant a créé un compte, contactez-nous pour suppression immédiate.</p>
+<hr />
+<h2>10. Publicités</h2>
+<p>Doro Map peut afficher des bannières publicitaires <strong>AdMob (Google)</strong> aux utilisateurs qui n'ont pas acheté le bonus « Remove Ads ». Ces publicités sont <strong>non personnalisées par défaut</strong> en Europe (RGPD-compliant sans consentement additionnel).</p>
+<p>Si vous vivez dans un pays où le consentement pour publicités personnalisées est requis, un écran de consentement (UMP) s'affichera au premier lancement.</p>
+<p>Vous pouvez retirer les publicités à vie pour 2,99 € via l'achat intégré « Remove Ads ».</p>
+<hr />
+<h2>11. Achats intégrés</h2>
+<p>Les paiements sont traités <strong>exclusivement par Apple</strong> via StoreKit / RevenueCat. Nous ne voyons ni ne stockons aucune information de paiement (numéro de carte, adresse de facturation, etc.). Seul un identifiant anonyme d'achat est reçu de RevenueCat pour valider votre accès aux fonctionnalités premium.</p>
+<hr />
+<h2>12. Transferts hors UE</h2>
+<p>Nos serveurs sont situés en Europe (Frankfurt). Certains prestataires (Apple, RevenueCat, Google/AdMob) peuvent traiter certaines données aux États-Unis. Ces transferts sont couverts par les Clauses Contractuelles Types (SCC) approuvées par la Commission européenne, ou par le cadre Data Privacy Framework (DPF) lorsque applicable.</p>
+<hr />
+<h2>13. Modifications de cette politique</h2>
+<p>Nous pouvons mettre à jour cette politique. Les changements majeurs vous seront notifiés dans l'app via une pop-up au démarrage. La date en tête de document indique la dernière révision.</p>
+<hr />
+<h2>14. Nous contacter</h2>
+<ul>
+<li><strong>Email support &amp; vie privée</strong> : <code>support@doromap.app</code></li>
+<li><strong>Adresse postale</strong> : <em>(à compléter — obligatoire pour la CNIL/App Store)</em></li>
+</ul>
+<p>Nous répondons à toute demande dans un délai de 30 jours maximum.</p>
+<hr />
+<p><em>Cette politique est écrite en langage clair pour être comprise. Elle n'est pas un contrat mais une déclaration de nos pratiques. En cas de contradiction avec les Conditions Générales d'Utilisation, ces dernières prévalent.</em></p>
+    <div class="footer">
+      <p>© 2026 Doro Map · <a href="mailto:support@doromap.app">support@doromap.app</a></p>
+    </div>
+  </div>
+</body>
+</html>
